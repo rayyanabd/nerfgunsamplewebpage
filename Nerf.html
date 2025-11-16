@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blaster Base - Your Nerf HQ</title>
+    <link rel="stylesheet" href="gun.css">
+</head>
+
+<body>
+
+
+    <div id="container">
+
+        <header id="header">
+            <h1>Blaster Base</h1>
+            <p class="subtitle">Official HQ for Foam Flinging Fun</p>
+        </header>
+
+        <nav id="navbar">
+            <ul>
+                <li><a href="#content">New Arrivals</a></li>
+                <li><a href="#pre-order-form">Pre-Orders</a></li>
+                <li><a href="#sidebar">Categories</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+
+        <aside id="sidebar">
+            <h2>Blaster Categories</h2>
+            <ul>
+                <li><a href="#">Elite 2.0</a></li>
+                <li><a href="#">Rival</a></li>
+                <li><a href="#">Mega</a></li>
+                <li><a href="#">Ultra</a></li>
+                <li><a href="#">Mod Shop</a></li>
+                <li><a href="#">Ammo &amp; Gear</a></li>
+            </ul>
+        </aside>
+
+        <main id="main">
+
+            <section id="content">
+                <h2>Newest Stock</h2>
+
+                <article class="product-card">
+                    <img src="Nerf1.jpeg" alt="A cool new foam blaster" class="product-image">
+                    <h3>The Vindicator</h3>
+                    <p>Fully automatic, 20-dart drum. The ultimate foam-flinger.</p>
+                    <span class="price">1500/- (PKR)</span>
+                </article>
+
+                <article class="product-card">
+                    <img src="Nerf2.jpeg" alt="A compact foam blaster" class="product-image">
+                    <h3>Rival Quickshot</h3>
+                    <p>High-impact rounds, pump-action, and precise accuracy.</p>
+                    <span class="price">2500/- (PKR)</span>
+                </article>
+
+                <article class="product-card">
+                    <img src="Nerf3.jpeg" alt="A large mega blaster" class="product-image">
+                    <h3>Mega Thunder</h3>
+                    <p>Fires whistling Mega darts for intimidating cover fire.</p>
+                    <span class="price">3000/- (PKR)</span>
+                </article>
+            </section>
+
+            <section id="pre-order-form">
+                <h2>Pre-Order The Next Big Thing!</h2>
+                <p>Sign up to get the 'Goliath' blaster first. Est. shipping Q1 2026.</p>
+
+                <form action="#" method="POST">
+
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="user_name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="user_email" required>
+                    </div>
+
+                    <fieldset class="form-group">
+                        <legend>Preferred Blaster Type</legend>
+
+                        <div>
+                            <input type="radio" id="type-rival" name="blaster_type" value="rival">
+                            <label for="type-rival">Rival (High-Impact)</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="type-elite" name="blaster_type" value="elite">
+                            <label for="type-elite">Elite (Darts)</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-group">
+                        <legend>Your Interests</legend>
+
+                        <div>
+                            <input type="checkbox" id="interest-modding" name="interests" value="modding">
+                            <label for="interest-modding">Blaster Modding</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="interest-comps" name="interests" value="competitions">
+                            <label for="interest-comps">Competitions</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="interest-collecting" name="interests" value="collecting">
+                            <label for="interest-collecting">Collecting</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="fav-series">Favorite Blaster Series:</label>
+                        <select id="fav-series" name="favorite_series">
+                            <option value="">--Please choose an option--</option>
+                            <option value="alpha-strike">Alpha Strike</option>
+                            <option value="mega">Mega</option>
+                            <option value="ultra">Ultra</option>
+                            <option value="zombie-strike">Zombie Strike</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments">Comments or Questions:</label>
+                        <textarea id="comments" name="user_comments" rows="5"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit" class="submit-btn">Submit Pre-Order</button>
+                    </div>
+                </form>
+            </section>
+
+        </main>
+
+        <footer id="footer">
+            <p>&copy; 2025 Blaster Base. All rights reserved. No Nerf, All Fun.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
